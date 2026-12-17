@@ -64,7 +64,7 @@ vim.opt.formatoptions:remove("t") -- Turn off auto formating.
 vim.opt.formatoptions:remove("o") -- O and o, don't continue comments
 vim.opt.formatoptions:remove("r") -- But do continue when pressing enter.
 
-vim.cmd [[colorscheme nordic]]
+vim.cmd [[colorscheme nord]]
 
 require('init')
 require('after')

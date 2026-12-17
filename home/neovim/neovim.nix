@@ -8,7 +8,7 @@
       pname = "${lib.strings.sanitizeDerivationName repo}";
       version = ref;
       src = builtins.fetchGit {
-        url = "git@github.com:${repo}.git";
+        url = "https://github.com/${repo}";
         ref = ref;
         rev = rev;
       };
@@ -86,6 +86,7 @@ in {
       # Theme
       nordic-nvim
       #austere-nvim # Custom
+      (fromGitHub "80c1e5321505aeb22b7a9f23eb82f1e193c12470" "main" "shaunsingh/nord.nvim")
 
       # Edition
       nvim-comment
