@@ -30,6 +30,13 @@ key.add({
 })
 
 key.add({
+  {"s", "<Plug>(leap)", desc = "Jump using leap", mode = "n"},
+  {"s", "<Plug>(leap)", desc = "Jump using leap", mode = "x"},
+  {"s", "<Plug>(leap)", desc = "Jump using leap", mode = "o"},
+  {"S", "<Plug>(leap-from-window)", desc = "Jump using leap", mode = "o"},
+})
+
+key.add({
 	{ ";", ":", desc = "Semicolon as colon" },
 	{ ";", ":", desc = "Semicolon as colon", mode = "v" },
 	{ ",", ";", desc = "Next find or til'" },
@@ -313,6 +320,8 @@ key.add({
 	{ "<leader>el", "<cmd>Lspsaga show_line_diagnostics<cr>", desc = "Line Diagnostic" },
 	{ "<leader>ew", "<cmd>Lspsaga show_workspace_diagnostics<cr>", desc = "Workspace Diagnostic" },
 })
+
+
 
 local function scroll_down()
 	if not require("noice.lsp").scroll(4) then
